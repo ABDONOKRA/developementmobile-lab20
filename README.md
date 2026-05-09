@@ -116,5 +116,7 @@ CREATE TABLE entree_contact (
 ---
 
 ## Résultats
+<img width="444" height="817" alt="image" src="https://github.com/user-attachments/assets/9d90cd4e-f2f7-4f4c-a335-a063ddbe8e0b" />
 
+  
 L'application permet de lire les contacts locaux, de les persister dans une base MySQL distante via une API REST, et d'effectuer des recherches en temps réel sur les données stockées. La validation des données est effectuée à la fois côté Android (longueur du mot-clé, champs vides) et côté serveur (format du numéro, champs obligatoires).
