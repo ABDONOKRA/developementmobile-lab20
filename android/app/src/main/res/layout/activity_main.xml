@@ -6,36 +6,38 @@
     android:padding="16dp">
 
     <Button
-        android:id="@+id/btnLoadContacts"
+        android:id="@+id/boutonCharger"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Charger les contacts" />
+        android:text="@string/btn_charger" />
 
     <Button
-        android:id="@+id/btnSyncContacts"
+        android:id="@+id/boutonSynchroniser"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Synchroniser vers le serveur" />
+        android:text="@string/btn_synchroniser" />
 
     <EditText
-        android:id="@+id/etKeyword"
+        android:id="@+id/champRecherche"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:hint="Rechercher par nom ou numéro" />
+        android:hint="@string/hint_recherche"
+        android:inputType="text"
+        android:maxLines="1" />
 
     <Button
-        android:id="@+id/btnSearch"
+        android:id="@+id/boutonChercher"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Rechercher" />
+        android:text="@string/btn_chercher" />
 
     <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recyclerViewContacts"
+        android:id="@+id/listeContacts"
         android:layout_width="match_parent"
-        android:layout_height="8dp"
+        android:layout_height="0dp"
         android:layout_weight="1"
         android:layout_marginTop="12dp" />
 

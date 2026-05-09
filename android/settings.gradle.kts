@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NumberBook"
+rootProject.name = "CarnetContacts"
 include(":app")
  

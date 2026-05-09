@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.numberbook"
+    namespace = "com.ennoukra.carnetcontacts"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.numberbook"
+        applicationId = "com.ennoukra.carnetcontacts"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
